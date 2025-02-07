@@ -9,26 +9,26 @@
 - [总文件夹](https://github.com/leezisheng/Domino-Series-Expansion-Board)
 
 ### 总线直流电机扩展板⚙️
-- [硬件介绍](https://github.com/leezisheng/Domino-Series-Expansion-Board/tree/main/Bus-Motor-Expansion-Board)
-- [使用教程]()
+- [硬件介绍和使用教程](https://github.com/leezisheng/Domino-Series-Expansion-Board/tree/main/Bus-Motor-Expansion-Board)
+- [硬件源文件获取](https://github.com/leezisheng/Domino-Series-Expansion-Board/tree/main/Bus-Motor-Expansion-Board/hardware)
 - [Arduino示例代码](https://github.com/leezisheng/Domino-Series-Expansion-Board/tree/main/Bus-Motor-Expansion-Board/code/Arduino)
 - [MicroPython示例代码](https://github.com/leezisheng/Domino-Series-Expansion-Board/tree/main/Bus-Motor-Expansion-Board/code/MicroPython)
 
 ### 总线舵机扩展板🤖
-- [硬件介绍](https://github.com/leezisheng/Domino-Series-Expansion-Board/tree/main/Serial-Servo-Driver-Board)
-- [使用教程]()
+- [硬件介绍和使用教程](https://github.com/leezisheng/Domino-Series-Expansion-Board/tree/main/Serial-Servo-Driver-Board)
+- [硬件源文件获取](https://github.com/leezisheng/Domino-Series-Expansion-Board/tree/main/Serial-Servo-Driver-Board/hardware)
 - [Arduino示例代码](https://github.com/leezisheng/Domino-Series-Expansion-Board/tree/main/Serial-Servo-Driver-Board/code/Arduino)
 - [MicroPython示例代码](https://github.com/leezisheng/Domino-Series-Expansion-Board/tree/main/Serial-Servo-Driver-Board/code/MicroPython)
 
 ### 数据转换扩展板📡
-- [硬件介绍](https://github.com/leezisheng/Domino-Series-Expansion-Board/tree/main/Data-Conversion-Board)
-- [使用教程]()
+- [硬件介绍和使用教程](https://github.com/leezisheng/Domino-Series-Expansion-Board/tree/main/Data-Conversion-Board)
+- [硬件源文件获取](https://github.com/leezisheng/Domino-Series-Expansion-Board/tree/main/Data-Conversion-Board/hardware)
 - [Arduino示例代码](https://github.com/leezisheng/Domino-Series-Expansion-Board/tree/main/Data-Conversion-Board/code/Arduino)
 - [MicroPython示例代码](https://github.com/leezisheng/Domino-Series-Expansion-Board/tree/main/Data-Conversion-Board/code/MicroPython)
 
 ### 信号发生扩展板🎶
-- [硬件介绍](https://github.com/leezisheng/Domino-Series-Expansion-Board/tree/main/Signal-Generator-Board)
-- [使用教程]()
+- [硬件介绍和使用教程](https://github.com/leezisheng/Domino-Series-Expansion-Board/tree/main/Signal-Generator-Board)
+- [硬件源文件获取](https://github.com/leezisheng/Domino-Series-Expansion-Board/tree/main/Signal-Generator-Board/hardware)
 - [Arduino示例代码](https://github.com/leezisheng/Domino-Series-Expansion-Board/tree/main/Signal-Generator-Board/code/Arduino)
 - [MicroPython示例代码](https://github.com/leezisheng/Domino-Series-Expansion-Board/tree/main/Signal-Generator-Board/code/MicroPython)
 

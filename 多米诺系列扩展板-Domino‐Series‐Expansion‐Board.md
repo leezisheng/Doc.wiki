@@ -215,13 +215,12 @@ We provide both MicroPython and Arduino example code, with **improved communicat
 
 We offer acrylic baseplates for expansion boards in two sizes:  
 The **large version** is designed for the SeeedStudio XIAO multifunctional expansion board, inspired by PCB traces and vias:  
-![04_1](image/04_1.jpg)  
-![04_2](image/04_2.jpg)  
-![04_3](image/04_3.jpg)  
-
+![04_1](https://github.com/leezisheng/Domino-Series-Expansion-Board/blob/main/image/04_1.jpg)
+![04_2](https://github.com/leezisheng/Domino-Series-Expansion-Board/blob/main/image/04_2.jpg)
+![04_3](https://github.com/leezisheng/Domino-Series-Expansion-Board/blob/main/image/04_3.jpg)
 The **small version** is suitable for compact expansion boards:  
-![05_1](image/05_1.JPG)
-![05_2](image/05_2.JPG)
+![05_1](https://github.com/leezisheng/Domino-Series-Expansion-Board/raw/main/image/05_1.JPG)
+![05_2](https://github.com/leezisheng/Domino-Series-Expansion-Board/blob/main/image/05_2.JPG)
 
 Both versions are made of **3mm thick acrylic** with precisely cut icons using AutoCAD software. The material is **thicker and more durable**, ensuring **real quality you can see!**  
 

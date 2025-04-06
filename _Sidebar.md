@@ -32,7 +32,7 @@
 - [Arduino示例代码](https://github.com/leezisheng/Domino-Series-Expansion-Board/tree/main/Signal-Generator-Board/code/Arduino)
 - [MicroPython示例代码](https://github.com/leezisheng/Domino-Series-Expansion-Board/tree/main/Signal-Generator-Board/code/MicroPython)
 
-### 信号发生扩展板🎶
+### 总线步进电机驱动板
 - [硬件介绍和使用教程](https://github.com/leezisheng/Domino-Series-Expansion-Board/tree/main/Bus-StepMotor-Expansion-Board)
 - [硬件源文件获取](https://github.com/leezisheng/Domino-Series-Expansion-Board/tree/main/Bus-StepMotor-Expansion-Board/hardware)
 - [MicroPython示例代码](https://github.com/leezisheng/Domino-Series-Expansion-Board/tree/main/Bus-StepMotor-Expansion-Board/code/MicroPython)

@@ -96,6 +96,25 @@
 
 我们提供了MicroPython和Arduino的示例代码，并且**对参考代码中通信部分进行优化，改进了其指令切换卡顿问题**，确保通信无误。
 
+## 单极性步进电机驱动板⚙️
+![00summary](https://github.com/leezisheng/Domino-Series-Expansion-Board/blob/main/Bus-StepMotor-Expansion-Board/image/00summary.png)
+![00actual1](https://github.com/leezisheng/Domino-Series-Expansion-Board/raw/main/Bus-StepMotor-Expansion-Board/image/00actual1.png)
+![00actual2](https://github.com/leezisheng/Domino-Series-Expansion-Board/blob/main/Bus-StepMotor-Expansion-Board/image/00actual2.png)
+
+[总线单极性步进电机扩展板](https://github.com/leezisheng/Domino-Series-Expansion-Board/tree/main/Bus-StepMotor-Expansion-Board)是一种用于通过串行通信接口I2C来控制多个单极性步进电机（例如28BYJ48、35BYJ46、35BY412L等五线四相步进电机）的扩展模块，具有以下主要特点：
+- **小尺寸设计：** 可以与XIAO系列主控板、Adafruit Qt Py系列主控直接连接，也可以作为独立模块使用。
+- **I2C接口：** 提供I2C总线接口，可堆叠式进行级联，同时4个地址位可选择，理论上可级联16个步进电机驱动扩展板。
+- **板载供电指示灯：** 电机供电和PWM扩展芯片供电。
+- **供电保护设计：** 支持接线端子和Type-C接口供电，防反接设计。
+- **可靠供电稳压：** 使用2颗220UF 固态电解电容供电稳压，相比于铝电解电容，固态电解电容具有更低的ESR（等效串联电阻）、更高的工作频率和更长的使用寿命。
+- **支持多种单极性步进电机：** 可用于驱动不同外径、减速比、供电电压的5线4相单极性步进电机（例如28BYJ-48），电压范围支持5V~24V，ULN2003达林顿管芯片每个通道的最大输出电流为 500mA，单个芯片的总电流限制为 2.5A
+- **不同驱动模式支持：** 支持单步驱动、全步驱动和半步驱动方式、带有多个步进电机通道的LED指示灯。
+
+总线单极性步进电机扩展板采用紧凑型设计，兼容XIAO系列主控板直连或独立使用，支持级联16个模块。板载ULN2003达林顿管驱动芯片（单通道500mA/整片2.5A），可适配28BYJ-48等5线4相步进电机（5-24V宽压供电），提供单步/全步/半步三种驱动模式，配备双固态电容稳压、防反接保护和可视化状态指示灯，兼具堆叠扩展能力与高可靠性。
+
+我们提供了MicroPython的示例代码，具有完善的异常检测机制，支持多电机独立控制。
+
+
 ## 扩展板亚克力底板📟
 我们提供了扩展板的亚克力底板，包括大小两个版本：
 大版本可以使用在SeeedStudio XIAO多功能扩展板上，底板部分灵感来源于PCB板上的连线和过孔：
@@ -210,6 +229,24 @@ The Signal Generator Expansion Board is used to generate adjustable frequency an
 - **Stability and Noise Filtering**: Compensation resistors optimize the performance of the in-phase amplifier to reduce parasitic effects. Tantalum capacitors are used to filter the op-amp power supply, ensuring high-frequency stability.
 
 We provide both MicroPython and Arduino example code, with **improved communication code to resolve instruction switching lag** and ensure smooth communication.
+
+## Bus Unipolar Stepper Motor Expansion Board ⚙️
+![00summary](https://github.com/leezisheng/Domino-Series-Expansion-Board/blob/main/Bus-StepMotor-Expansion-Board/image/00summary.png)
+![00actual1](https://github.com/leezisheng/Domino-Series-Expansion-Board/raw/main/Bus-StepMotor-Expansion-Board/image/00actual1.png)
+![00actual2](https://github.com/leezisheng/Domino-Series-Expansion-Board/blob/main/Bus-StepMotor-Expansion-Board/image/00actual2.png)
+
+The [Bus Unipolar Stepper Motor Expansion Board](https://github.com/leezisheng/Domino-Series-Expansion-Board/tree/main/Bus-StepMotor-Expansion-Board) is a module designed to control multiple unipolar stepper motors (e.g., 5-wire 4-phase stepper motors like 28BYJ48, 35BYJ46, 35BY412L) via the I2C serial communication interface. Key features include:  
+- **Compact Design:** Compatible with XIAO series and Adafruit Qt Py series main control boards, or usable as a standalone module.  
+- **I2C Interface:** Supports daisy-chaining with stackable expansion. Four address bits allow theoretical cascading of up to 16 driver boards.  
+- **Onboard Power Indicators:** LEDs for motor power and PWM expansion chip power.  
+- **Power Protection:** Supports power input via terminal blocks or Type-C port with reverse-polarity protection.  
+- **Stable Power Regulation:** Utilizes two 220μF solid-state capacitors for lower ESR, higher frequency performance, and longer lifespan compared to aluminum electrolytic capacitors.  
+- **Broad Compatibility:** Drives various 5-wire 4-phase unipolar stepper motors (e.g., 28BYJ-48) at 5V–24V. ULN2003 Darlington array provides 500mA per channel (2.5A total per chip).  
+- **Multiple Driving Modes:** Supports single-step, full-step, and half-step modes, with per-channel LED indicators.  
+
+This expansion board combines a compact footprint (directly attachable to XIAO mainboards or standalone use) with ULN2003 drivers (500mA/channel, 2.5A total) for 5-wire 4-phase steppers (5–24V input). Dual solid capacitors ensure stable power, while reverse-polarity protection and visual status LEDs enhance reliability in stacked configurations.  
+
+We provide MicroPython sample code with robust error handling for multi-motor independent control.  
 
 ## Acrylic Baseplate for Expansion Board 📟
 

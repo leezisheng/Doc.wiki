@@ -42,6 +42,15 @@
 - [硬件源文件获取](https://github.com/leezisheng/Domino-Series-Expansion-Board/tree/main/Relay-Expansion-Board/hardware)
 - [MicroPython示例代码](https://github.com/leezisheng/Domino-Series-Expansion-Board/tree/main/Relay-Expansion-Board/code/MicroPython)
 
+### 继电器扩展板
+- [硬件介绍和使用教程](https://github.com/leezisheng/Domino-Series-Expansion-Board/tree/main/Relay-Expansion-Board)
+- [硬件源文件获取](https://github.com/leezisheng/Domino-Series-Expansion-Board/tree/main/Relay-Expansion-Board/hardware)
+- [MicroPython示例代码](https://github.com/leezisheng/Domino-Series-Expansion-Board/tree/main/Relay-Expansion-Board/code/MicroPython)
+
+### 锂电池充放电管理扩展板
+- [硬件介绍和使用教程](https://github.com/leezisheng/Domino-Series-Expansion-Board/tree/main/Li-ion-BMS-Board)
+- [硬件源文件获取](https://github.com/leezisheng/Domino-Series-Expansion-Board/tree/main/Li-ion-BMS-Board/hardware)
+
 ## MicroPython开源仓库
 - [仓库介绍](https://github.com/leezisheng/freakstudio-arduino-libraries)
 - [串口舵机库](https://github.com/leezisheng/freakstudio-micropython-libraries/tree/main/serial_servo)

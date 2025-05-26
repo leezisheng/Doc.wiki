@@ -134,7 +134,7 @@
 ![01fake](https://github.com/leezisheng/Domino-Series-Expansion-Board/blob/main/Li-ion-BMS-Board/image/01fake.png)
 ![02real](https://github.com/leezisheng/Domino-Series-Expansion-Board/blob/main/Li-ion-BMS-Board/image/02real.png)
 
-锂电池充放电管理板采用小尺寸设计，既可直接连接XIAO系列主控板使用，也可作为独立模块单独应用。核心采用SY3501D芯片，具备锂电池充放电管理与5V升压功能，提供稳定的5V/1A输出。
+[锂电池充放电管理板](https://github.com/leezisheng/Domino-Series-Expansion-Board/tree/main/Li-ion-BMS-Board)采用小尺寸设计，既可直接连接XIAO系列主控板使用，也可作为独立模块单独应用。核心采用SY3501D芯片，具备锂电池充放电管理与5V升压功能，提供稳定的5V/1A输出。
 
 **板载LED指示灯清晰显示工作状态：**
 - 放电时绿色灯亮，停止放电时熄灭；
@@ -304,7 +304,7 @@ Features optocoupler isolation and LEDs (lit when relay is engaged). Supports up
 ![01fake](https://github.com/leezisheng/Domino-Series-Expansion-Board/blob/main/Li-ion-BMS-Board/image/01fake.png)
 ![02real](https://github.com/leezisheng/Domino-Series-Expansion-Board/blob/main/Li-ion-BMS-Board/image/02real.png)
 
-The compact lithium battery management board can be directly connected to XIAO series main control boards or used as a standalone module. Featuring the SY3501D chip, it integrates lithium battery charge-discharge management and 5V boost functions, delivering stable 5V/1A output.
+[The compact lithium battery management board](https://github.com/leezisheng/Domino-Series-Expansion-Board/tree/main/Li-ion-BMS-Board) can be directly connected to XIAO series main control boards or used as a standalone module. Featuring the SY3501D chip, it integrates lithium battery charge-discharge management and 5V boost functions, delivering stable 5V/1A output.
 
 **Dual-color LED status indication:**
 - Green light on during discharging, off when idle

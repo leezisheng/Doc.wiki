@@ -298,7 +298,7 @@ Uses MOSFETs for efficient switching with optocoupler isolation and LED status i
 Features optocoupler isolation and LEDs (lit when relay is engaged). Supports up to **250V 8A AC** or **30V 8A DC**. PCB design references Seeed's Relay Module for IoT & home automation.  
 ![00image1](https://github.com/leezisheng/Domino-Series-Expansion-Board/raw/main/Relay-Expansion-Board/image/04MOS.png)
 
-# Li-ion-BMS-Board🔌
+## Li-ion-BMS-Board🔌
 
 ![00summary](https://github.com/leezisheng/Domino-Series-Expansion-Board/raw/main/Li-ion-BMS-Board/image/00summary.png)
 ![01fake](https://github.com/leezisheng/Domino-Series-Expansion-Board/blob/main/Li-ion-BMS-Board/image/01fake.png)

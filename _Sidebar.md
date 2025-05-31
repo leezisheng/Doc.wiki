@@ -51,6 +51,10 @@
 - [硬件介绍和使用教程](https://github.com/leezisheng/Domino-Series-Expansion-Board/tree/main/Li-ion-BMS-Board)
 - [硬件源文件获取](https://github.com/leezisheng/Domino-Series-Expansion-Board/tree/main/Li-ion-BMS-Board/hardware)
 
+### Grove接口扩展板
+- [硬件介绍和使用教程](https://github.com/leezisheng/Domino-Series-Expansion-Board/tree/main/Grove-Interface-Expansion-Board)
+- [硬件源文件获取](https://github.com/leezisheng/Domino-Series-Expansion-Board/tree/main/Grove-Interface-Expansion-Board/hardware)
+
 ## MicroPython开源仓库
 - [仓库介绍](https://github.com/leezisheng/freakstudio-arduino-libraries)
 - [串口舵机库](https://github.com/leezisheng/freakstudio-micropython-libraries/tree/main/serial_servo)

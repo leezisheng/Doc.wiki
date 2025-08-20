@@ -5,8 +5,7 @@
 - [文档链接](https://github.com/leezisheng/Doc/tree/master/%E4%B8%80%E6%96%87%E9%80%9F%E9%80%9A%20Python%20%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1%E7%BC%96%E7%A8%8B)
 
 ### 一文速通Python并行计算
-- [文档链接]
-(https://github.com/leezisheng/Doc/tree/master/%E4%B8%80%E6%96%87%E9%80%9F%E9%80%9APython%E5%B9%B6%E8%A1%8C%E8%AE%A1%E7%AE%97)
+- [文档链接](https://github.com/leezisheng/Doc/tree/master/%E4%B8%80%E6%96%87%E9%80%9F%E9%80%9APython%E5%B9%B6%E8%A1%8C%E8%AE%A1%E7%AE%97)
 
 ## 多米诺系列扩展板/Domino-Series-Expansion-Board
 - [系列介绍](https://github.com/leezisheng/Doc/wiki/%E5%A4%9A%E7%B1%B3%E8%AF%BA%E7%B3%BB%E5%88%97%E6%89%A9%E5%B1%95%E6%9D%BF-Domino%E2%80%90Series%E2%80%90Expansion%E2%80%90Board)
